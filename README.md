@@ -4,6 +4,7 @@ A 19-page website built as a case study: homepage, product, pricing, industry, c
 
 - **Website:** <https://ughani1567.github.io/support-monster-zendesk/>
 - **Main case study page:** <https://ughani1567.github.io/support-monster-zendesk/integrations/zendesk/>
+- **All links as a PDF:** [`website-links.pdf`](website-links.pdf)
 
 | File | What it is |
 |---|---|
