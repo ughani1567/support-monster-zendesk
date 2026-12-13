@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- At launch, add this entry to the existing support.monster sitemap. Do not replace that file. -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>https://support.monster/integrations/zendesk</loc>
+    <lastmod>2026-12-13</lastmod>
+  </url>
+</urlset>
