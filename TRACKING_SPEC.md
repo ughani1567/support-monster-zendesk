@@ -158,9 +158,21 @@ window.dispatchEvent(new CustomEvent('sm:callback-accepted'));
 
 Work in this order. Each check tells you whether to move on.
 
-### Check 1. Search Console: are these the right searches, and do they bring clicks?
+### Check 1. Search Console: are the right pages indexed, and do the right searches bring clicks?
 
-Filter to the commercial pages, exclude branded queries, then look at queries, countries and position.
+**First, indexing.** 2,500 impressions prove that some pages are indexed, not that the important ones are. Open the Pages report, then run URL Inspection on each commercial page.
+
+| What you see | Likely cause | Do this |
+|---|---|---|
+| "Discovered – currently not indexed" | Google knows the URL but hasn't crawled it | Link to it from the homepage and the hub, and check it is in the sitemap |
+| "Crawled – currently not indexed" | Google read it but chose not to index it, often because it is thin or similar to another page | Add detail specific to that page, or merge it |
+| "Duplicate" or "Alternate page with proper canonical tag" | Google chose another URL | Compare the Google-selected canonical with yours, then fix the tag, links and redirects |
+| "Not found (404)" | A wrong or old URL, such as `/pricing/` with a slash | Redirect it with a 301 |
+| Indexed, but the booking button is missing from the tested page's screenshot | Google can't load part of the page | Check blocked files and script errors |
+
+After a fix, request indexing once and check again in a week or two. Asking repeatedly doesn't speed it up.
+
+**Then, searches and clicks.** Filter to the commercial pages, exclude branded queries, then look at queries, countries and position.
 
 | What you see | Likely cause | Do this |
 |---|---|---|
