@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How AI Support Deployment Works, Step by Step | Support.Monster</title>
+<meta name="description" content="From a 30-minute review to a live AI support agent: what our engineers do, what we need from you, and how a conversation is handled.">
+<link rel="canonical" href="https://support.monster/how-it-works">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+<meta name="theme-color" content="#820076">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Support.Monster">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="How a Support.Monster deployment works">
+<meta property="og:description" content="From a 30-minute review to a live AI support agent: what our engineers do, what we need from you, and how a conversation is handled.">
+<meta property="og:url" content="https://support.monster/how-it-works">
+<meta property="og:image" content="https://ughani1567.github.io/support-monster-zendesk/assets/og-site.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="AI customer support, run by our engineers. Support.Monster by Bykea.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../assets/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+<link rel="preload" href="../assets/plus-jakarta-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/page.css">
+<!-- Set data-gtm-id to the real container (GTM-XXXXXXX) at launch. Empty = events queue in dataLayer only. -->
+<script src="../assets/tracking.js" defer data-gtm-id=""></script>
+<script src="../assets/page.js" defer></script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Organization",
+   "@id": "https://support.monster/#organization",
+   "name": "Support.Monster",
+   "url": "https://support.monster/",
+   "logo": "https://support.monster/images/brand/logo-horizontal.png",
+   "description": "Managed AI customer support operations: engineers who integrate, tune and maintain AI across WhatsApp, voice, telephony and existing helpdesks.",
+   "parentOrganization": {
+    "@type": "Organization",
+    "name": "Bykea"
+   }
+  },
+  {
+   "@type": "Service",
+   "@id": "https://support.monster/how-it-works#service",
+   "name": "AI support deployment",
+   "serviceType": "Managed AI customer support",
+   "description": "From a 30-minute review to a live AI support agent: what our engineers do, what we need from you, and how a conversation is handled.",
+   "url": "https://support.monster/how-it-works",
+   "provider": {
+    "@id": "https://support.monster/#organization"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://support.monster/how-it-works#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://support.monster/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "How it works",
+     "item": "https://support.monster/how-it-works"
+    }
+   ]
+  },
+  {
+   "@type": "WebPage",
+   "@id": "https://support.monster/how-it-works#webpage",
+   "url": "https://support.monster/how-it-works",
+   "name": "How a Support.Monster deployment works",
+   "inLanguage": "en",
+   "dateModified": "2026-12-13",
+   "publisher": {
+    "@id": "https://support.monster/#organization"
+   },
+   "about": {
+    "@id": "https://support.monster/how-it-works#service"
+   },
+   "breadcrumb": {
+    "@id": "https://support.monster/how-it-works#breadcrumb"
+   }
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://support.monster/how-it-works#faq",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "How long does it take to go live?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Most businesses are live within a couple of weeks. WhatsApp verification and the number of systems to connect make the biggest difference."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Will our support stop during the switch?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Your team keeps answering customers while our engineers build and test."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can we use our existing WhatsApp number?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. We can set the AI up on your existing WhatsApp Business number."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What happens after launch?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Our engineers review conversations, tune the AI and handle model changes. How many hours are included depends on your plan."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+</head>
+<body data-page-category="product" data-solution="how_it_works">
+<a class="skip" href="#main">Skip to content</a>
+<p class="notice">Case study build. Not the official Support.Monster website.</p>
+
+<header class="site-header">
+  <div class="wrap bar">
+    <a class="logo" href="../"><img src="../assets/logo.webp" alt="Support.Monster by Bykea" width="248" height="32"></a>
+    <nav class="nav-wide" aria-label="Main">
+      <a href="../engineering/">Engineering</a>
+      <a href="../solutions/">Solutions</a>
+      <a href="./" aria-current="page">How it works</a>
+      <a href="../integrations/">Integrations</a>
+      <a href="../pricing/">Pricing</a>
+      <a class="btn btn-primary btn-sm" href="https://calendly.com/maayr/30min" data-book data-cta="header">Book a call</a>
+    </nav>
+    <details class="nav-small">
+      <summary>Menu</summary>
+      <nav aria-label="Main, mobile">
+      <a href="../engineering/">Engineering</a>
+      <a href="../solutions/">Solutions</a>
+      <a href="./" aria-current="page">How it works</a>
+      <a href="../integrations/">Integrations</a>
+      <a href="../pricing/">Pricing</a>
+      <a href="https://calendly.com/maayr/30min" data-book data-cta="header_mobile">Book a call</a>
+      </nav>
+    </details>
+  </div>
+</header>
+
+<main id="main">
+<article>
+
+  <section class="hero" aria-labelledby="h1">
+    <div class="wrap">
+      <div>
+        <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="../">Home</a></li><li aria-current="page">How it works</li></ol></nav>
+        <h1 id="h1" class="h1-wide">From first call to a <span class="accent">live AI support agent</span></h1>
+        <p class="lead">Our engineers do the building while your team keeps answering customers. Most teams are live within a couple of weeks.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="https://calendly.com/maayr/30min" data-book data-cta="hero">Book a 30-minute deployment review</a>
+          <a class="btn btn-ghost" href="https://support.monster/#live-demo" data-track="start_live_ai_demo" data-cta="hero">Talk to the live AI agent</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap sec" aria-labelledby="deploy">
+    <h2 id="deploy">The four steps to launch</h2>
+    <ol class="flow flow-4">
+      <li><h3>Scope</h3><p>A 30-minute review of your channels, volumes and the systems your support depends on.</p></li>
+      <li><h3>Connect</h3><p>We set up and verify WhatsApp Business API access, then connect your channels, CRM or helpdesk.</p></li>
+      <li><h3>Train</h3><p>We build agents on your own ticket history and tune them in your customers’ languages.</p></li>
+      <li><h3>Go live</h3><p>We launch, review the conversations with you and keep improving the AI.</p></li>
+    </ol>
+    <p class="note">Prefer to watch? <a href="https://support.monster/#how-it-works">See the full product demo on support.monster</a>.</p>
+  </section>
+
+  <section class="wrap sec" aria-labelledby="needs">
+    <h2 id="needs">What we need from you</h2>
+    <p class="intro">A little preparation keeps the timeline short.</p>
+    <div class="tcard">
+    <table class="stack" role="table" aria-labelledby="needs">
+      <thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">Item</th><th role="columnheader" scope="col">Why it matters</th></tr></thead>
+      <tbody role="rowgroup">
+        <tr role="row"><th role="rowheader" scope="row">Access to your systems</th><td role="cell" data-l="Why it matters">So the AI can look up orders, customers or tickets</td></tr>
+        <tr role="row"><th role="rowheader" scope="row">Past tickets or chat history</th><td role="cell" data-l="Why it matters">So answers match how your team really replies</td></tr>
+        <tr role="row"><th role="rowheader" scope="row">Rules for the AI</th><td role="cell" data-l="Why it matters">What it may do alone, and what needs a person’s approval</td></tr>
+        <tr role="row"><th role="rowheader" scope="row">One decision maker</th><td role="cell" data-l="Why it matters">To approve answers and test before launch</td></tr>
+      </tbody>
+    </table>
+    </div>
+  </section>
+
+  <section class="wrap sec" aria-labelledby="conversation">
+    <h2 id="conversation">What happens in a conversation</h2>
+    <ol class="flow flow-4">
+      <li><h3>A customer gets in touch</h3><p>By message, voice note or call, in their own language.</p></li>
+      <li><h3>The AI finds the answer</h3><p>It reads the order, customer record or ticket it needs.</p></li>
+      <li><h3>It acts</h3><p>It replies and can create a ticket, trigger a refund or update a record.</p></li>
+      <li><h3>A person steps in</h3><p>When needed, your agent joins with the whole conversation in view.</p></li>
+    </ol>
+  </section>
+
+  <section class="wrap sec narrow" id="faq" aria-labelledby="faq-h">
+    <h2 id="faq-h">Common questions</h2>
+    <div class="faq">
+      <details open><summary><h3>How long does it take to go live?</h3></summary><p>Most businesses are live within a couple of weeks. WhatsApp verification and the number of systems to connect make the biggest difference.</p></details>
+      <details><summary><h3>Will our support stop during the switch?</h3></summary><p>Your team keeps answering customers while our engineers build and test.</p></details>
+      <details><summary><h3>Can we use our existing WhatsApp number?</h3></summary><p>Yes. We can set the AI up on your existing WhatsApp Business number.</p></details>
+      <details><summary><h3>What happens after launch?</h3></summary><p>Our engineers review conversations, tune the AI and handle model changes. How many hours are included depends on your plan.</p></details>
+    </div>
+  </section>
+
+  <section class="sec plan-band" id="book" aria-labelledby="plan">
+    <div class="wrap cta">
+      <div><h2 id="plan">Start with step one</h2><p class="intro">The 30-minute review covers your channels, volumes and systems. You’ll leave with a scope.</p></div>
+      <div><a class="btn btn-primary" href="https://calendly.com/maayr/30min" data-book data-cta="final">Choose a time</a>
+        <p class="sub-action">Prefer the phone? <a href="https://support.monster/#call-back" data-track="callback_open" data-cta="final">Request a callback</a></p></div>
+    </div>
+  </section>
+
+</article>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="f-grid">
+      <div><a href="../"><img src="../assets/logo.webp" alt="Support.Monster by Bykea" width="248" height="32" loading="lazy"></a><p>Engineers who run your customer support on AI, across every channel your customers use.</p></div>
+      <nav aria-label="Product"><h2>Product</h2><a href="../whatsapp-chatbot/">WhatsApp Chatbot</a><a href="../whatsapp-marketing/">WhatsApp Marketing</a><a href="../whatsapp-calling/">WhatsApp Calling</a><a href="../pricing/">Pricing</a></nav>
+      <nav aria-label="Explore"><h2>Explore</h2><a href="../engineering/">Engineering</a><a href="../solutions/">Solutions</a><a href="./">How it works</a><a href="../integrations/">Integrations</a><a href="../integrations/zendesk/">Zendesk</a></nav>
+      <nav aria-label="Industries"><h2>Industries</h2><a href="../financial-services/">Financial services</a><a href="../healthcare/">Healthcare</a><a href="../retail/">Retail</a><a href="../travel/">Travel</a></nav>
+      <nav aria-label="Compare"><h2>Compare</h2><a href="../vs-zendesk/">vs Zendesk</a><a href="../vs-respond-io/">vs Respond.io</a><a href="../vs-wati/">vs WATI</a><a href="../vs-interakt/">vs Interakt</a><a href="../compare/">All comparisons</a></nav>
+    </div>
+    <div class="f-end"><p>Case study build for Support.Monster. Not the official website.</p><p><a href="https://support.monster/privacy">Privacy Policy</a> <a href="https://support.monster/terms">Terms &amp; Conditions</a> <a href="https://support.monster/data-deletion">Data Deletion</a></p></div>
+  </div>
+</footer>
+
+<div class="sticky" id="sticky"><a class="btn btn-primary" href="https://calendly.com/maayr/30min" data-book data-cta="sticky_mobile">Book a 30-minute review</a></div>
+
+<dialog id="booking" aria-labelledby="booking-h">
+  <div class="d-head"><h2 id="booking-h">Book your deployment review</h2><button type="button" id="booking-close">Close</button></div>
+  <div id="booking-frame"></div>
+  <p>Calendar not loading? <a href="https://calendly.com/maayr/30min" target="_blank" rel="noopener">Open it in a new tab</a></p>
+</dialog>
+</body>
+</html>

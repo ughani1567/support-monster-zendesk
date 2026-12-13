@@ -30,8 +30,9 @@ Code: [`assets/tracking.js`](assets/tracking.js) (events and attribution) and [`
 | `booking_time_selected` | A date and time are picked in Calendly | `cta_location`, `form_provider` |
 | `callback_open` | "Request a callback" is clicked | `cta_location` |
 | `review_planner_select` | A planner answer changes | `cta_location` |
-| `section_view` | The systems, comparison, cost or booking section is first seen | `section_name` |
+| `section_view` | The systems, comparison, cost, price estimate, plans or booking section is first seen | `section_name` |
 | `integration_select` | An integration is opened from the hub | `cta_location` |
+| `pricing_estimate_change` | An answer in the pricing calculator changes | `cta_location`, such as `calculator_seats` |
 | `pricing_click` | The pricing link is clicked | `cta_location` |
 | `faq_open` | A question is opened | `question` |
 
@@ -42,10 +43,10 @@ Code: [`assets/tracking.js`](assets/tracking.js) (events and attribution) and [`
 | Parameter | Example | Notes |
 |---|---|---|
 | `page_path` | `/integrations/zendesk` | No query string |
-| `page_category` | `integration` | From `<body data-page-category>`. The hub sends `integration_hub` |
-| `selected_solution` | `zendesk` | From `<body data-solution>`. The hub sends `all` |
-| `selected_integration` | `shopify` | Planner answer. Default `zendesk_only`, or `not_selected` on the hub |
-| `primary_channel` | `whatsapp` | Planner answer. Default `whatsapp`, or `not_selected` on the hub |
+| `page_category` | `integration` | From `<body data-page-category>`. Others: `home`, `product`, `pricing`, `industry`, `comparison`, `comparison_hub`, `integration_hub` |
+| `selected_solution` | `zendesk` | From `<body data-solution>`. The homepage and integrations hub send `all` |
+| `selected_integration` | `shopify` | Planner answer. Default `zendesk_only`, or `not_selected` on pages without the planner |
+| `primary_channel` | `whatsapp` | Planner answer. Default `whatsapp`, or `not_selected` on pages without the planner |
 | `lead_source`, `lead_medium` | `google`, `organic` | This session |
 | `is_organic` | `true` | `lead_medium` is `organic` |
 | `utm_campaign`, `utm_content`, `utm_term` | `q1_zendesk` | Only when present in the URL |

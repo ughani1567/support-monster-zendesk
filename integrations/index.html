@@ -28,144 +28,140 @@
 <script src="../assets/page.js" defer></script>
 <script type="application/ld+json">
 {
-  "@context": "https://schema.org",
-  "@graph": [
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Organization",
+   "@id": "https://support.monster/#organization",
+   "name": "Support.Monster",
+   "url": "https://support.monster/",
+   "logo": "https://support.monster/images/brand/logo-horizontal.png",
+   "description": "Managed AI customer support operations: engineers who integrate, tune and maintain AI across WhatsApp, voice, telephony and existing helpdesks.",
+   "parentOrganization": {
+    "@type": "Organization",
+    "name": "Bykea"
+   }
+  },
+  {
+   "@type": "Service",
+   "@id": "https://support.monster/integrations#service",
+   "name": "Managed AI support integrations",
+   "serviceType": "Managed AI customer support",
+   "description": "Connect AI support to Zendesk, Salesforce, Shopify, Genesys, BigQuery and more. Our engineers build, tune and maintain the connection for you.",
+   "url": "https://support.monster/integrations",
+   "provider": {
+    "@id": "https://support.monster/#organization"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://support.monster/integrations#breadcrumb",
+   "itemListElement": [
     {
-      "@type": "Organization",
-      "@id": "https://support.monster/#organization",
-      "name": "Support.Monster",
-      "url": "https://support.monster/",
-      "logo": "https://support.monster/images/brand/logo-horizontal.png",
-      "description": "Managed AI customer support operations: engineers who integrate, tune and maintain AI across WhatsApp, voice, telephony and existing helpdesks.",
-      "parentOrganization": {
-        "@type": "Organization",
-        "name": "Bykea"
-      }
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://support.monster/"
     },
     {
-      "@type": "CollectionPage",
-      "@id": "https://support.monster/integrations#webpage",
-      "url": "https://support.monster/integrations",
-      "name": "AI support integrations",
-      "inLanguage": "en",
-      "dateModified": "2026-12-13",
-      "about": {
-        "@id": "https://support.monster/integrations#service"
-      },
-      "breadcrumb": {
-        "@id": "https://support.monster/integrations#breadcrumb"
-      },
-      "publisher": {
-        "@id": "https://support.monster/#organization"
-      },
-      "hasPart": {
-        "@type": "WebPage",
-        "@id": "https://support.monster/integrations/zendesk#webpage",
-        "url": "https://support.monster/integrations/zendesk",
-        "name": "AI Agents for Zendesk, Run by Engineers"
-      }
-    },
-    {
-      "@type": "Service",
-      "@id": "https://support.monster/integrations#service",
-      "name": "Managed AI support integrations",
-      "serviceType": "Managed AI customer support integration",
-      "description": "Connect AI support to Zendesk, Salesforce, Shopify, Genesys, BigQuery and more. Our engineers build, tune and maintain the connection for you.",
-      "url": "https://support.monster/integrations",
-      "provider": {
-        "@id": "https://support.monster/#organization"
-      }
-    },
-    {
-      "@type": "BreadcrumbList",
-      "@id": "https://support.monster/integrations#breadcrumb",
-      "itemListElement": [
-        {
-          "@type": "ListItem",
-          "position": 1,
-          "name": "Home",
-          "item": "https://support.monster/"
-        },
-        {
-          "@type": "ListItem",
-          "position": 2,
-          "name": "Integrations",
-          "item": "https://support.monster/integrations"
-        }
-      ]
-    },
-    {
-      "@type": "FAQPage",
-      "@id": "https://support.monster/integrations#faq",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "Which systems does Support.Monster integrate with?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Support.Monster integrates with Salesforce, Zendesk, Zoho, HubSpot, Freshdesk, Genesys, Microsoft Dynamics 365 and Shopify, plus most databases, including AWS and BigQuery."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "What if our system is not on the list?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Tell us what you use in the review and we will confirm whether it is compatible. Custom integrations are built by our engineers on the Enterprise plan."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Do we have to replace our helpdesk or CRM?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "No. Our engineers connect the AI to the stack you already have. If you would rather start fresh, they can deploy ours instead."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "What can the AI do inside our systems?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "It can look up records to answer a question, and take actions such as creating a ticket, triggering a refund or updating a record. Your agents can take over any conversation."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Who maintains the integration after launch?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Our engineers do. You can have a dedicated engineer or a fractional share of one, depending on your volume."
-          }
-        }
-      ]
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Integrations",
+     "item": "https://support.monster/integrations"
     }
-  ]
+   ]
+  },
+  {
+   "@type": "CollectionPage",
+   "@id": "https://support.monster/integrations#webpage",
+   "url": "https://support.monster/integrations",
+   "name": "AI support that works with the systems you already run",
+   "inLanguage": "en",
+   "dateModified": "2026-12-13",
+   "publisher": {
+    "@id": "https://support.monster/#organization"
+   },
+   "about": {
+    "@id": "https://support.monster/integrations#service"
+   },
+   "breadcrumb": {
+    "@id": "https://support.monster/integrations#breadcrumb"
+   }
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://support.monster/integrations#faq",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Which systems does Support.Monster integrate with?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Support.Monster integrates with Salesforce, Zendesk, Zoho, HubSpot, Freshdesk, Genesys, Microsoft Dynamics 365 and Shopify, plus most databases, including AWS and BigQuery."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What if our system is not on the list?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Tell us what you use in the review and we will confirm whether it is compatible. Custom integrations are built by our engineers on the Enterprise plan."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Do we have to replace our helpdesk or CRM?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. Our engineers connect the AI to the stack you already have. If you would rather start fresh, they can deploy ours instead."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What can the AI do inside our systems?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "It can look up records to answer a question, and take actions such as creating a ticket, triggering a refund or updating a record. Your agents can take over any conversation."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Who maintains the integration after launch?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Our engineers do. You can have a dedicated engineer or a fractional share of one, depending on your volume."
+     }
+    }
+   ]
+  }
+ ]
 }
 </script>
 </head>
 <body data-page-category="integration_hub" data-solution="all">
 <a class="skip" href="#main">Skip to content</a>
+<p class="notice">Case study build. Not the official Support.Monster website.</p>
 
 <header class="site-header">
   <div class="wrap bar">
-    <a class="logo" href="https://support.monster/"><img src="../assets/logo.webp" alt="Support.Monster by Bykea" width="248" height="32"></a>
+    <a class="logo" href="../"><img src="../assets/logo.webp" alt="Support.Monster by Bykea" width="248" height="32"></a>
     <nav class="nav-wide" aria-label="Main">
-      <a href="https://support.monster/#engineering">Engineering</a>
-      <a href="https://support.monster/#solutions">Solutions</a>
-      <a href="zendesk/#flow">How it works</a>
+      <a href="../engineering/">Engineering</a>
+      <a href="../solutions/">Solutions</a>
+      <a href="../how-it-works/">How it works</a>
       <a href="./" aria-current="page">Integrations</a>
-      <a href="zendesk/#cost">Pricing</a>
+      <a href="../pricing/">Pricing</a>
       <a class="btn btn-primary btn-sm" href="https://calendly.com/maayr/30min" data-book data-cta="header">Book a call</a>
     </nav>
     <details class="nav-small">
       <summary>Menu</summary>
       <nav aria-label="Main, mobile">
-        <a href="https://support.monster/#engineering">Engineering</a>
-        <a href="https://support.monster/#solutions">Solutions</a>
-        <a href="zendesk/#flow">How it works</a>
-        <a href="./" aria-current="page">Integrations</a>
-        <a href="zendesk/#cost">Pricing</a>
+      <a href="../engineering/">Engineering</a>
+      <a href="../solutions/">Solutions</a>
+      <a href="../how-it-works/">How it works</a>
+      <a href="./" aria-current="page">Integrations</a>
+      <a href="../pricing/">Pricing</a>
+      <a href="https://calendly.com/maayr/30min" data-book data-cta="header_mobile">Book a call</a>
       </nav>
     </details>
   </div>
@@ -173,12 +169,11 @@
 
 <main id="main">
 <article>
-
-  <section class="hero" aria-labelledby="h1">
+<section class="hero" aria-labelledby="h1">
     <div class="wrap">
       <nav class="crumbs" aria-label="Breadcrumb">
         <ol>
-          <li><a href="https://support.monster/">Home</a></li>
+          <li><a href="../">Home</a></li>
           <li aria-current="page">Integrations</li>
         </ol>
       </nav>
@@ -195,7 +190,7 @@
     <h2 id="systems">Systems we connect</h2>
     <p class="intro">The examples show what the AI typically uses in each system. You decide the exact access in the deployment review.</p>
 
-    <a class="featured" href="zendesk/" data-track="integration_select" data-cta="hub_zendesk">
+    <a class="featured" href="../integrations/zendesk/" data-track="integration_select" data-cta="hub_zendesk">
       <h3>Zendesk</h3>
       <p>Keep Zendesk for ticketing and add AI on WhatsApp, voice notes and calls. See how tickets, handoff and costs work.</p>
       <span class="more">Read the Zendesk guide</span>
@@ -265,11 +260,11 @@
 <footer class="site-footer">
   <div class="wrap">
     <div class="f-grid">
-      <div><a href="https://support.monster/"><img src="../assets/logo.webp" alt="Support.Monster by Bykea" width="248" height="32" loading="lazy"></a><p>Engineers who run your customer support on AI, across every channel your customers use.</p></div>
-      <nav aria-label="Product"><h2>Product</h2><a href="https://support.monster/whatsapp-chatbot">WhatsApp Chatbot</a><a href="https://support.monster/whatsapp-marketing">WhatsApp Marketing</a><a href="https://support.monster/whatsapp-calling">WhatsApp Calling</a><a href="https://support.monster/pricing">Pricing</a></nav>
-      <nav aria-label="Integrations"><h2>Integrations</h2><a href="./">All integrations</a><a href="zendesk/">Zendesk</a></nav>
-      <nav aria-label="Industries"><h2>Industries</h2><a href="https://support.monster/financial-services">Financial services</a><a href="https://support.monster/healthcare">Healthcare</a><a href="https://support.monster/retail">Retail</a><a href="https://support.monster/travel">Travel</a></nav>
-      <nav aria-label="Compare"><h2>Compare</h2><a href="https://support.monster/vs-zendesk">vs Zendesk</a><a href="https://support.monster/vs-respond-io">vs Respond.io</a><a href="https://support.monster/vs-wati">vs WATI</a><a href="https://support.monster/vs-interakt">vs Interakt</a><a href="https://support.monster/compare">All comparisons</a></nav>
+      <div><a href="../"><img src="../assets/logo.webp" alt="Support.Monster by Bykea" width="248" height="32" loading="lazy"></a><p>Engineers who run your customer support on AI, across every channel your customers use.</p></div>
+      <nav aria-label="Product"><h2>Product</h2><a href="../whatsapp-chatbot/">WhatsApp Chatbot</a><a href="../whatsapp-marketing/">WhatsApp Marketing</a><a href="../whatsapp-calling/">WhatsApp Calling</a><a href="../pricing/">Pricing</a></nav>
+      <nav aria-label="Explore"><h2>Explore</h2><a href="../engineering/">Engineering</a><a href="../solutions/">Solutions</a><a href="../how-it-works/">How it works</a><a href="./">Integrations</a><a href="../integrations/zendesk/">Zendesk</a></nav>
+      <nav aria-label="Industries"><h2>Industries</h2><a href="../financial-services/">Financial services</a><a href="../healthcare/">Healthcare</a><a href="../retail/">Retail</a><a href="../travel/">Travel</a></nav>
+      <nav aria-label="Compare"><h2>Compare</h2><a href="../vs-zendesk/">vs Zendesk</a><a href="../vs-respond-io/">vs Respond.io</a><a href="../vs-wati/">vs WATI</a><a href="../vs-interakt/">vs Interakt</a><a href="../compare/">All comparisons</a></nav>
     </div>
     <div class="f-end"><p>Case study build for Support.Monster. Not the official website.</p><p><a href="https://support.monster/privacy">Privacy Policy</a> <a href="https://support.monster/terms">Terms &amp; Conditions</a> <a href="https://support.monster/data-deletion">Data Deletion</a></p></div>
   </div>

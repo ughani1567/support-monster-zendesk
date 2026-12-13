@@ -1,0 +1,170 @@
+<section class="hero" aria-labelledby="h1">
+    <div class="wrap hero-grid">
+      <div>
+        <nav class="crumbs" aria-label="Breadcrumb">
+          <ol>
+            <li><a href="{{/}}">Home</a></li>
+            <li><a href="{{/integrations}}">Integrations</a></li>
+            <li aria-current="page">Zendesk</li>
+          </ol>
+        </nav>
+        <h1 id="h1">AI agents for Zendesk, <span class="accent">run by our engineers</span></h1>
+        <p class="lead">Keep Zendesk as your ticketing system. We connect an AI agent to it, cover WhatsApp messages, voice notes and calls, and keep tuning it after launch.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="https://calendly.com/maayr/30min" data-book data-cta="hero">Book a 30-minute deployment review</a>
+          <a class="btn btn-ghost" href="https://support.monster/#live-demo" data-track="start_live_ai_demo" data-cta="hero">Talk to the live AI agent</a>
+        </div>
+        <p class="sub-action">Prefer the phone? <a href="https://support.monster/#call-back" data-track="callback_open" data-cta="hero">Request a callback</a></p>
+      </div>
+
+      <figure class="demo">
+        <div class="chat">
+          <p class="who">Customer on WhatsApp</p>
+          <div class="bubble">
+            <span class="wave" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>
+            <span lang="ur" dir="rtl" class="urdu">میرا آرڈر ابھی تک نہیں آیا</span>
+            <span class="gloss">Urdu voice note: “My order still hasn’t arrived”</span>
+          </div>
+        </div>
+        <div class="ticket">
+          <p class="who">Ticket in Zendesk</p>
+          <p class="t-title">Late delivery, order 4821</p>
+          <dl>
+            <div><dt>Transcript</dt><dd>Added in Urdu and English</dd></div>
+            <div><dt>Order system</dt><dd>Courier delay found</dd></div>
+            <div><dt>Handoff</dt><dd>Sara joins with full context</dd></div>
+          </dl>
+        </div>
+        <figcaption>Example conversation, for illustration.</figcaption>
+      </figure>
+    </div>
+    <div class="wrap">
+      <ul class="proof">
+        <li><img src="{{/assets/meta-partner.webp}}" alt="Meta Business Partner" width="118" height="40"></li>
+        <li><strong>No markup</strong> on Meta’s WhatsApp charges</li>
+        <li><strong>AI usage billed to you directly</strong>, on the model you choose</li>
+        <li><strong>Live in a couple of weeks</strong> for most teams</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="wrap sec narrow" aria-labelledby="what">
+    <h2 id="what">What is managed AI support for Zendesk?</h2>
+    <p class="answer">Managed AI support for Zendesk means an outside engineering team connects an AI agent to your Zendesk account, trains it on your ticket history and maintains it every week. Zendesk stays the system of record. With Support.Monster, the AI answers on WhatsApp, voice and your other channels, and your own agents can take over any conversation.</p>
+  </section>
+
+  <section class="wrap sec" aria-labelledby="flow">
+    <h2 id="flow">How the AI works with your Zendesk tickets</h2>
+    <p class="intro">This is a typical setup. Your fields, groups and permissions are agreed in the deployment review.</p>
+    <ol class="flow">
+      <li><h3>Message arrives</h3><p>A customer sends a WhatsApp message, voice note or call. Voice notes are transcribed and translated.</p></li>
+      <li><h3>AI looks it up</h3><p>The agent reads the ticket history, plus the order system, CRM or database the answer depends on.</p></li>
+      <li><h3>AI acts</h3><p>It replies in the customer’s language and can create a ticket, trigger a refund or update a record.</p></li>
+      <li><h3>Your team takes over</h3><p>When a person is needed, your agent joins with the whole conversation in view.</p></li>
+    </ol>
+
+    <h3 class="table-title" id="map">What gets written to Zendesk</h3>
+    <div class="tcard">
+    <table class="stack" role="table" aria-labelledby="map">
+      <thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">When this happens</th><th role="columnheader" scope="col">What your agents see</th><th role="columnheader" scope="col">Zendesk API used</th></tr></thead>
+      <tbody role="rowgroup">
+        <tr role="row"><th role="rowheader" scope="row">New issue</th><td role="cell" data-l="Agents see">A ticket with the request as its first comment</td><td role="cell" data-l="API"><code>POST /api/v2/tickets</code></td></tr>
+        <tr role="row"><th role="rowheader" scope="row">Voice note or call</th><td role="cell" data-l="Agents see">Transcript and translation as an internal note</td><td role="cell" data-l="API"><code>PUT /api/v2/tickets/{id}</code></td></tr>
+        <tr role="row"><th role="rowheader" scope="row">Same customer returns</th><td role="cell" data-l="Agents see">The existing ticket, matched to the conversation</td><td role="cell" data-l="API">Lookup by <code>external_id</code></td></tr>
+        <tr role="row"><th role="rowheader" scope="row">Ticket changes in Zendesk</th><td role="cell" data-l="Agents see">No extra step: the AI picks up the new status</td><td role="cell" data-l="API">Signed webhooks</td></tr>
+        <tr role="row"><th role="rowheader" scope="row">Access</th><td role="cell" data-l="Agents see">A limited connection your admin can revoke</td><td role="cell" data-l="API">OAuth, <code>tickets:read</code> and <code>tickets:write</code></td></tr>
+      </tbody>
+    </table>
+    </div>
+  </section>
+
+  <section class="wrap sec" aria-labelledby="compare">
+    <h2 id="compare">Zendesk’s own AI agents or a managed AI layer?</h2>
+    <p class="intro">Both keep your tickets in Zendesk. The difference is who does the work, how AI is billed and what WhatsApp can do.</p>
+    <div class="tcard">
+    <table class="stack cmp" role="table" aria-labelledby="compare">
+      <thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">Topic</th><th role="columnheader" scope="col" class="us">Support.Monster on Zendesk</th><th role="columnheader" scope="col">Zendesk AI agents</th></tr></thead>
+      <tbody role="rowgroup">
+        <tr role="row"><th role="rowheader" scope="row">Who builds and tunes it</th><td role="cell" class="us" data-l="Support.Monster">Our engineers, reviewed every week</td><td role="cell" data-l="Zendesk">Your team, or paid Professional Services</td></tr>
+        <tr role="row"><th role="rowheader" scope="row">How AI is billed</th><td role="cell" class="us" data-l="Support.Monster">Model usage, billed to you directly</td><td role="cell" data-l="Zendesk">Per automated resolution beyond your allowance: $1.50 committed, $2.00 pay as you go</td></tr>
+        <tr role="row"><th role="rowheader" scope="row">Choice of AI model</th><td role="cell" class="us" data-l="Support.Monster">You choose: Claude, ChatGPT, Gemini and others</td><td role="cell" data-l="Zendesk">Part of the Zendesk product</td></tr>
+        <tr role="row"><th role="rowheader" scope="row">WhatsApp calls on your number</th><td role="cell" class="us" data-l="Support.Monster">Yes, where Meta’s market rules allow</td><td role="cell" data-l="Zendesk">No. Zendesk says a number added for messaging can no longer receive WhatsApp calls</td></tr>
+        <tr role="row"><th role="rowheader" scope="row">Number held by another provider</th><td role="cell" class="us" data-l="Support.Monster">Can be set up on your existing number</td><td role="cell" data-l="Zendesk">Must be migrated to Zendesk</td></tr>
+        <tr role="row"><th role="rowheader" scope="row">Ticketing and reporting</th><td role="cell" class="us" data-l="Support.Monster">Stays in Zendesk, plus QA scoring and deflection reports</td><td role="cell" data-l="Zendesk">Native to Zendesk</td></tr>
+      </tbody>
+    </table>
+    </div>
+    <div class="fit">
+      <div class="fit-us"><h3>Choose the managed layer if</h3><ul><li>WhatsApp, voice notes or calls carry much of your support</li><li>Answers depend on systems outside Zendesk</li><li>Nobody on your team has time to tune an AI every week</li></ul></div>
+      <div><h3>Choose Zendesk AI agents if</h3><ul><li>Most of your volume is email and web chat</li><li>Your help centre already answers most questions</li><li>You have an admin who wants to configure it in-house</li></ul></div>
+    </div>
+    <p class="note">Thinking of replacing Zendesk instead? <a href="{{/vs-zendesk}}">Compare Support.Monster and Zendesk feature by feature</a>.</p>
+  </section>
+
+  <section class="wrap sec" aria-labelledby="cost">
+    <h2 id="cost">What it costs, and who bills you</h2>
+    <p class="intro">You see each charge separately. Your Zendesk subscription stays between you and Zendesk.</p>
+    <dl class="costs">
+      <div><dt>Platform plan</dt><dd><strong>$50 a month</strong>Standard, with 25,000 messages and $100 one-time onboarding. Enterprise is priced to your volume.</dd></div>
+      <div><dt>Managed service</dt><dd><strong>From $450 a month</strong>Our engineers build, tune and run it. Managed plans carry no platform fee.</dd></div>
+      <div><dt>AI model usage</dt><dd><strong>Billed to you directly</strong>We manage token costs and performance on the model you choose.</dd></div>
+      <div><dt>WhatsApp messages</dt><dd><strong>Meta’s own rates</strong>Passed through with no markup.</dd></div>
+    </dl>
+    <p class="note">The right plan depends on your volume and systems. <a href="{{/pricing}}" data-track="pricing_click" data-cta="cost">See full pricing</a> or get a figure in the review.</p>
+  </section>
+
+  <section class="sec plan-band" id="book" aria-labelledby="plan">
+    <div class="wrap plan">
+      <form id="planner" aria-labelledby="plan">
+        <h2 id="plan">Plan your deployment review</h2>
+        <p class="intro">Answer two questions and see what we would cover in your 30 minutes.</p>
+        <fieldset>
+          <legend>What else should the AI read?</legend>
+          <label><input type="radio" name="system" value="zendesk_only" checked><span>Only Zendesk</span></label>
+          <label><input type="radio" name="system" value="shopify"><span>Shopify</span></label>
+          <label><input type="radio" name="system" value="salesforce"><span>Salesforce</span></label>
+          <label><input type="radio" name="system" value="database"><span>BigQuery or AWS</span></label>
+          <label><input type="radio" name="system" value="custom"><span>Something we built</span></label>
+        </fieldset>
+        <fieldset>
+          <legend>Where do most customers reach you?</legend>
+          <label><input type="radio" name="channel" value="whatsapp" checked><span>WhatsApp</span></label>
+          <label><input type="radio" name="channel" value="phone"><span>Phone</span></label>
+          <label><input type="radio" name="channel" value="web_app"><span>Website or app</span></label>
+          <label><input type="radio" name="channel" value="social_email"><span>Social or email</span></label>
+        </fieldset>
+      </form>
+      <div class="agenda">
+        <h3>Your 30-minute review</h3>
+        <ol aria-live="polite">
+          <li><span id="a-system">Which ticket types in Zendesk the AI should handle first, based on your ticket history.</span></li>
+          <li><span id="a-channel">Your WhatsApp number: current provider, verification and whether you want calls on it.</span></li>
+          <li><span>When the AI should hand over, and to which Zendesk group.</span></li>
+        </ol>
+        <a class="btn btn-light" href="https://calendly.com/maayr/30min" data-book data-cta="planner">Choose a time</a>
+        <p>We scope what deployment looks like for your stack.</p>
+      </div>
+    </div>
+    <div class="wrap">
+      <h3 class="alt-h">Not ready for a meeting?</h3>
+      <ul class="alts">
+        <li><a href="https://support.monster/#live-demo" data-track="start_live_ai_demo" data-cta="alternatives"><strong>Talk to the live AI agent</strong><span>Speak to it in your browser. It uses your microphone.</span></a></li>
+        <li><a href="https://support.monster/#call-back" data-track="callback_open" data-cta="alternatives"><strong>Request a phone callback</strong><span>Enter your number and our AI assistant calls you.</span></a></li>
+        <li><a href="https://wa.me/15558419387?text=Hi%21%20We%20use%20Zendesk%20and%20want%20to%20add%20AI%20support." data-track="whatsapp_or_social_chat_click" data-channel="whatsapp" data-cta="alternatives"><strong>Message us on WhatsApp</strong><span>Send a text or voice note. The same AI answers.</span></a></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="wrap sec narrow" id="faq" aria-labelledby="faq-h">
+    <h2 id="faq-h">Zendesk AI integration: common questions</h2>
+    <div class="faq">
+      <details open><summary><h3>Do we have to leave Zendesk?</h3></summary><p>No. Zendesk stays your ticketing system and your team keeps working there. Support.Monster adds the AI layer on WhatsApp, voice and your other channels, and our engineers handle the connection.</p></details>
+      <details><summary><h3>Can we use our existing WhatsApp Business number?</h3></summary><p>Yes. The solution can be set up on your existing WhatsApp Business number, so customers keep the number they know. If that number is already connected to Zendesk, we plan the move with you in the review.</p></details>
+      <details><summary><h3>Can a human agent take over from the AI?</h3></summary><p>Yes. Every conversation supports human handoff. Your agent can step in mid-chat with the full context, so the customer does not have to start over.</p></details>
+      <details><summary><h3>Does it handle voice notes in Urdu and other languages?</h3></summary><p>Yes. Voice notes are transcribed, translated and answered in the customer's own language, including Urdu. Transcription is tuned to how your customers actually speak.</p></details>
+      <details><summary><h3>Who pays for AI usage?</h3></summary><p>You do, directly. You choose the model, such as Claude, ChatGPT or Gemini, and are billed for its usage directly. Our engineers manage token costs, performance and optimisation.</p></details>
+      <details><summary><h3>How long does it take to go live?</h3></summary><p>Most businesses are live within a couple of weeks. The timeline depends on WhatsApp Business API verification and how many systems we connect.</p></details>
+      <details><summary><h3>How is this different from Zendesk's own AI agents?</h3></summary><p>Zendesk AI agents are a product your team configures, billed per automated resolution beyond the plan allowance. Support.Monster is a managed service: our engineers connect, train and maintain the AI, and you pay for model usage directly.</p></details>
+    </div>
+    <p class="sources">Zendesk facts checked on <time datetime="2026-12-13">13 December 2026</time> against its <a href="https://www.zendesk.com/pricing/" rel="noopener">pricing page</a>, <a href="https://support.zendesk.com/hc/en-us/articles/4408842821786-Adding-WhatsApp-channels-to-the-Agent-Workspace" rel="noopener">WhatsApp channel guide</a> and <a href="https://developer.zendesk.com/api-reference/ticketing/tickets/tickets/" rel="noopener">Tickets API reference</a>. Features and prices can change, so confirm them with Zendesk. Zendesk is a trademark of Zendesk, Inc. No affiliation or endorsement is implied.</p>
+  </section>

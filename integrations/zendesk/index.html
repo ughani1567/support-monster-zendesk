@@ -12,7 +12,7 @@
 <meta property="og:site_name" content="Support.Monster">
 <meta property="og:locale" content="en_US">
 <meta property="og:title" content="AI agents for Zendesk, run by our engineers">
-<meta property="og:description" content="Keep Zendesk as your ticketing system. Our engineers add, tune and maintain the AI on WhatsApp, voice notes and calls.">
+<meta property="og:description" content="Keep Zendesk. Our engineers add and run an AI agent for WhatsApp, voice notes and calls that works your tickets and hands over to your team.">
 <meta property="og:url" content="https://support.monster/integrations/zendesk">
 <meta property="og:image" content="https://ughani1567.github.io/support-monster-zendesk/assets/og-zendesk.png">
 <meta property="og:image:width" content="1200">
@@ -28,90 +28,186 @@
 <script src="../../assets/page.js" defer></script>
 <script type="application/ld+json">
 {
-  "@context": "https://schema.org",
-  "@graph": [
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Organization",
+   "@id": "https://support.monster/#organization",
+   "name": "Support.Monster",
+   "url": "https://support.monster/",
+   "logo": "https://support.monster/images/brand/logo-horizontal.png",
+   "description": "Managed AI customer support operations: engineers who integrate, tune and maintain AI across WhatsApp, voice, telephony and existing helpdesks.",
+   "parentOrganization": {
+    "@type": "Organization",
+    "name": "Bykea"
+   }
+  },
+  {
+   "@type": "Service",
+   "@id": "https://support.monster/integrations/zendesk#service",
+   "name": "Managed AI support for Zendesk",
+   "serviceType": "Managed AI customer support",
+   "description": "Keep Zendesk. Our engineers add and run an AI agent for WhatsApp, voice notes and calls that works your tickets and hands over to your team.",
+   "url": "https://support.monster/integrations/zendesk",
+   "provider": {
+    "@id": "https://support.monster/#organization"
+   },
+   "offers": [
     {
-      "@type": "Organization",
-      "@id": "https://support.monster/#organization",
-      "name": "Support.Monster",
-      "url": "https://support.monster/",
-      "logo": "https://support.monster/images/brand/logo-horizontal.png",
-      "description": "Managed AI customer support operations: engineers who integrate, tune and maintain AI across WhatsApp, voice, telephony and existing helpdesks.",
-      "parentOrganization": { "@type": "Organization", "name": "Bykea" }
+     "@type": "Offer",
+     "name": "Standard platform plan",
+     "url": "https://support.monster/pricing",
+     "priceSpecification": {
+      "@type": "UnitPriceSpecification",
+      "price": "50",
+      "priceCurrency": "USD",
+      "unitText": "MONTH"
+     }
     },
     {
-      "@type": "WebPage",
-      "@id": "https://support.monster/integrations/zendesk#webpage",
-      "url": "https://support.monster/integrations/zendesk",
-      "name": "AI Agents for Zendesk, Run by Engineers",
-      "inLanguage": "en",
-      "dateModified": "2026-12-13",
-      "about": { "@id": "https://support.monster/integrations/zendesk#service" },
-      "breadcrumb": { "@id": "https://support.monster/integrations/zendesk#breadcrumb" },
-      "publisher": { "@id": "https://support.monster/#organization" }
-    },
-    {
-      "@type": "Service",
-      "@id": "https://support.monster/integrations/zendesk#service",
-      "name": "Managed AI support for Zendesk",
-      "serviceType": "Managed AI customer support integration",
-      "description": "Support.Monster engineers connect an AI support agent to an existing Zendesk account, covering WhatsApp messages, voice notes and calls, then tune and maintain it.",
-      "url": "https://support.monster/integrations/zendesk",
-      "provider": { "@id": "https://support.monster/#organization" },
-      "audience": { "@type": "BusinessAudience", "audienceType": "Support operations leaders and CTOs using Zendesk" },
-      "offers": [
-        { "@type": "Offer", "name": "Standard platform plan", "url": "https://support.monster/pricing", "priceSpecification": { "@type": "UnitPriceSpecification", "price": "50", "priceCurrency": "USD", "unitText": "MONTH" } },
-        { "@type": "Offer", "name": "Managed service plans", "url": "https://support.monster/pricing", "priceSpecification": { "@type": "UnitPriceSpecification", "minPrice": "450", "priceCurrency": "USD", "unitText": "MONTH" } }
-      ]
-    },
-    {
-      "@type": "BreadcrumbList",
-      "@id": "https://support.monster/integrations/zendesk#breadcrumb",
-      "itemListElement": [
-        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://support.monster/" },
-        { "@type": "ListItem", "position": 2, "name": "Integrations", "item": "https://support.monster/integrations" },
-        { "@type": "ListItem", "position": 3, "name": "Zendesk", "item": "https://support.monster/integrations/zendesk" }
-      ]
-    },
-    {
-      "@type": "FAQPage",
-      "@id": "https://support.monster/integrations/zendesk#faq",
-      "mainEntity": [
-        { "@type": "Question", "name": "Do we have to leave Zendesk?", "acceptedAnswer": { "@type": "Answer", "text": "No. Zendesk stays your ticketing system and your team keeps working there. Support.Monster adds the AI layer on WhatsApp, voice and your other channels, and our engineers handle the connection." } },
-        { "@type": "Question", "name": "Can we use our existing WhatsApp Business number?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. The solution can be set up on your existing WhatsApp Business number, so customers keep the number they know. If that number is already connected to Zendesk, we plan the move with you in the review." } },
-        { "@type": "Question", "name": "Can a human agent take over from the AI?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Every conversation supports human handoff. Your agent can step in mid-chat with the full context, so the customer does not have to start over." } },
-        { "@type": "Question", "name": "Does it handle voice notes in Urdu and other languages?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Voice notes are transcribed, translated and answered in the customer's own language, including Urdu. Transcription is tuned to how your customers actually speak." } },
-        { "@type": "Question", "name": "Who pays for AI usage?", "acceptedAnswer": { "@type": "Answer", "text": "You do, directly. You choose the model, such as Claude, ChatGPT or Gemini, and are billed for its usage directly. Our engineers manage token costs, performance and optimisation." } },
-        { "@type": "Question", "name": "How long does it take to go live?", "acceptedAnswer": { "@type": "Answer", "text": "Most businesses are live within a couple of weeks. The timeline depends on WhatsApp Business API verification and how many systems we connect." } },
-        { "@type": "Question", "name": "How is this different from Zendesk's own AI agents?", "acceptedAnswer": { "@type": "Answer", "text": "Zendesk AI agents are a product your team configures, billed per automated resolution beyond the plan allowance. Support.Monster is a managed service: our engineers connect, train and maintain the AI, and you pay for model usage directly." } }
-      ]
+     "@type": "Offer",
+     "name": "Managed service plans",
+     "url": "https://support.monster/pricing",
+     "priceSpecification": {
+      "@type": "UnitPriceSpecification",
+      "minPrice": "450",
+      "priceCurrency": "USD",
+      "unitText": "MONTH"
+     }
     }
-  ]
+   ]
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://support.monster/integrations/zendesk#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://support.monster/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Integrations",
+     "item": "https://support.monster/integrations"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Zendesk",
+     "item": "https://support.monster/integrations/zendesk"
+    }
+   ]
+  },
+  {
+   "@type": "WebPage",
+   "@id": "https://support.monster/integrations/zendesk#webpage",
+   "url": "https://support.monster/integrations/zendesk",
+   "name": "AI agents for Zendesk, run by our engineers",
+   "inLanguage": "en",
+   "dateModified": "2026-12-13",
+   "publisher": {
+    "@id": "https://support.monster/#organization"
+   },
+   "about": {
+    "@id": "https://support.monster/integrations/zendesk#service"
+   },
+   "breadcrumb": {
+    "@id": "https://support.monster/integrations/zendesk#breadcrumb"
+   }
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://support.monster/integrations/zendesk#faq",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Do we have to leave Zendesk?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. Zendesk stays your ticketing system and your team keeps working there. Support.Monster adds the AI layer on WhatsApp, voice and your other channels, and our engineers handle the connection."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can we use our existing WhatsApp Business number?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. The solution can be set up on your existing WhatsApp Business number, so customers keep the number they know. If that number is already connected to Zendesk, we plan the move with you in the review."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can a human agent take over from the AI?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. Every conversation supports human handoff. Your agent can step in mid-chat with the full context, so the customer does not have to start over."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Does it handle voice notes in Urdu and other languages?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. Voice notes are transcribed, translated and answered in the customer's own language, including Urdu. Transcription is tuned to how your customers actually speak."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Who pays for AI usage?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "You do, directly. You choose the model, such as Claude, ChatGPT or Gemini, and are billed for its usage directly. Our engineers manage token costs, performance and optimisation."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How long does it take to go live?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Most businesses are live within a couple of weeks. The timeline depends on WhatsApp Business API verification and how many systems we connect."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How is this different from Zendesk's own AI agents?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Zendesk AI agents are a product your team configures, billed per automated resolution beyond the plan allowance. Support.Monster is a managed service: our engineers connect, train and maintain the AI, and you pay for model usage directly."
+     }
+    }
+   ]
+  }
+ ]
 }
 </script>
 </head>
 <body data-page-category="integration" data-solution="zendesk">
 <a class="skip" href="#main">Skip to content</a>
+<p class="notice">Case study build. Not the official Support.Monster website.</p>
 
 <header class="site-header">
   <div class="wrap bar">
-    <a class="logo" href="https://support.monster/"><img src="../../assets/logo.webp" alt="Support.Monster by Bykea" width="248" height="32"></a>
+    <a class="logo" href="../../"><img src="../../assets/logo.webp" alt="Support.Monster by Bykea" width="248" height="32"></a>
     <nav class="nav-wide" aria-label="Main">
-      <a href="https://support.monster/#engineering">Engineering</a>
-      <a href="https://support.monster/#solutions">Solutions</a>
-      <a href="#flow">How it works</a>
-      <a href="../">Integrations</a>
-      <a href="#cost">Pricing</a>
+      <a href="../../engineering/">Engineering</a>
+      <a href="../../solutions/">Solutions</a>
+      <a href="../../how-it-works/">How it works</a>
+      <a href="../../integrations/">Integrations</a>
+      <a href="../../pricing/">Pricing</a>
       <a class="btn btn-primary btn-sm" href="https://calendly.com/maayr/30min" data-book data-cta="header">Book a call</a>
     </nav>
     <details class="nav-small">
       <summary>Menu</summary>
       <nav aria-label="Main, mobile">
-        <a href="https://support.monster/#engineering">Engineering</a>
-        <a href="https://support.monster/#solutions">Solutions</a>
-        <a href="#flow">How it works</a>
-        <a href="../">Integrations</a>
-        <a href="#cost">Pricing</a>
+      <a href="../../engineering/">Engineering</a>
+      <a href="../../solutions/">Solutions</a>
+      <a href="../../how-it-works/">How it works</a>
+      <a href="../../integrations/">Integrations</a>
+      <a href="../../pricing/">Pricing</a>
+      <a href="https://calendly.com/maayr/30min" data-book data-cta="header_mobile">Book a call</a>
       </nav>
     </details>
   </div>
@@ -119,14 +215,13 @@
 
 <main id="main">
 <article>
-
-  <section class="hero" aria-labelledby="h1">
+<section class="hero" aria-labelledby="h1">
     <div class="wrap hero-grid">
       <div>
         <nav class="crumbs" aria-label="Breadcrumb">
           <ol>
-            <li><a href="https://support.monster/">Home</a></li>
-            <li><a href="../">Integrations</a></li>
+            <li><a href="../../">Home</a></li>
+            <li><a href="../../integrations/">Integrations</a></li>
             <li aria-current="page">Zendesk</li>
           </ol>
         </nav>
@@ -220,7 +315,7 @@
       <div class="fit-us"><h3>Choose the managed layer if</h3><ul><li>WhatsApp, voice notes or calls carry much of your support</li><li>Answers depend on systems outside Zendesk</li><li>Nobody on your team has time to tune an AI every week</li></ul></div>
       <div><h3>Choose Zendesk AI agents if</h3><ul><li>Most of your volume is email and web chat</li><li>Your help centre already answers most questions</li><li>You have an admin who wants to configure it in-house</li></ul></div>
     </div>
-    <p class="note">Thinking of replacing Zendesk instead? <a href="https://support.monster/vs-zendesk">Compare Support.Monster and Zendesk feature by feature</a>.</p>
+    <p class="note">Thinking of replacing Zendesk instead? <a href="../../vs-zendesk/">Compare Support.Monster and Zendesk feature by feature</a>.</p>
   </section>
 
   <section class="wrap sec" aria-labelledby="cost">
@@ -232,7 +327,7 @@
       <div><dt>AI model usage</dt><dd><strong>Billed to you directly</strong>We manage token costs and performance on the model you choose.</dd></div>
       <div><dt>WhatsApp messages</dt><dd><strong>Meta’s own rates</strong>Passed through with no markup.</dd></div>
     </dl>
-    <p class="note">The right plan depends on your volume and systems. <a href="https://support.monster/pricing" data-track="pricing_click" data-cta="cost">See full pricing</a> or get a figure in the review.</p>
+    <p class="note">The right plan depends on your volume and systems. <a href="../../pricing/" data-track="pricing_click" data-cta="cost">See full pricing</a> or get a figure in the review.</p>
   </section>
 
   <section class="sec plan-band" id="book" aria-labelledby="plan">
@@ -297,11 +392,11 @@
 <footer class="site-footer">
   <div class="wrap">
     <div class="f-grid">
-      <div><a href="https://support.monster/"><img src="../../assets/logo.webp" alt="Support.Monster by Bykea" width="248" height="32" loading="lazy"></a><p>Engineers who run your customer support on AI, across every channel your customers use.</p></div>
-      <nav aria-label="Product"><h2>Product</h2><a href="https://support.monster/whatsapp-chatbot">WhatsApp Chatbot</a><a href="https://support.monster/whatsapp-marketing">WhatsApp Marketing</a><a href="https://support.monster/whatsapp-calling">WhatsApp Calling</a><a href="https://support.monster/pricing">Pricing</a></nav>
-      <nav aria-label="Integrations"><h2>Integrations</h2><a href="../">All integrations</a><a href="./">Zendesk</a></nav>
-      <nav aria-label="Industries"><h2>Industries</h2><a href="https://support.monster/financial-services">Financial services</a><a href="https://support.monster/healthcare">Healthcare</a><a href="https://support.monster/retail">Retail</a><a href="https://support.monster/travel">Travel</a></nav>
-      <nav aria-label="Compare"><h2>Compare</h2><a href="https://support.monster/vs-zendesk">vs Zendesk</a><a href="https://support.monster/vs-respond-io">vs Respond.io</a><a href="https://support.monster/vs-wati">vs WATI</a><a href="https://support.monster/vs-interakt">vs Interakt</a><a href="https://support.monster/compare">All comparisons</a></nav>
+      <div><a href="../../"><img src="../../assets/logo.webp" alt="Support.Monster by Bykea" width="248" height="32" loading="lazy"></a><p>Engineers who run your customer support on AI, across every channel your customers use.</p></div>
+      <nav aria-label="Product"><h2>Product</h2><a href="../../whatsapp-chatbot/">WhatsApp Chatbot</a><a href="../../whatsapp-marketing/">WhatsApp Marketing</a><a href="../../whatsapp-calling/">WhatsApp Calling</a><a href="../../pricing/">Pricing</a></nav>
+      <nav aria-label="Explore"><h2>Explore</h2><a href="../../engineering/">Engineering</a><a href="../../solutions/">Solutions</a><a href="../../how-it-works/">How it works</a><a href="../../integrations/">Integrations</a><a href="./">Zendesk</a></nav>
+      <nav aria-label="Industries"><h2>Industries</h2><a href="../../financial-services/">Financial services</a><a href="../../healthcare/">Healthcare</a><a href="../../retail/">Retail</a><a href="../../travel/">Travel</a></nav>
+      <nav aria-label="Compare"><h2>Compare</h2><a href="../../vs-zendesk/">vs Zendesk</a><a href="../../vs-respond-io/">vs Respond.io</a><a href="../../vs-wati/">vs WATI</a><a href="../../vs-interakt/">vs Interakt</a><a href="../../compare/">All comparisons</a></nav>
     </div>
     <div class="f-end"><p>Case study build for Support.Monster. Not the official website.</p><p><a href="https://support.monster/privacy">Privacy Policy</a> <a href="https://support.monster/terms">Terms &amp; Conditions</a> <a href="https://support.monster/data-deletion">Data Deletion</a></p></div>
   </div>

@@ -35,6 +35,9 @@ h2[id]{scroll-margin-top:96px}
 .btn-light:hover{background:var(--tint)}
 .btn-sm{min-height:42px;padding:8px 20px;font-size:.94rem}
 
+/* Case study notice */
+.notice{background:#250022;color:#fff;font-size:.85rem;line-height:1.4;text-align:center;padding:8px 16px}
+
 /* Header */
 .site-header{position:sticky;top:0;z-index:10;background:#fff;border-bottom:1px solid var(--line)}
 .bar{display:flex;align-items:center;justify-content:space-between;min-height:68px;gap:20px}
@@ -68,6 +71,8 @@ h2[id]{scroll-margin-top:96px}
 .wave i:nth-child(3n){height:22px}
 .wave i:nth-child(4n+1){height:15px}
 .urdu{font-size:1.15rem;line-height:1.7}
+.who-ai{margin-top:14px}
+.bubble-ai{background:var(--tint);border-radius:14px 4px 14px 14px}
 .gloss{font-size:.88rem;color:var(--muted)}
 .t-title{font-weight:700;margin-bottom:10px}
 .ticket dl div{display:flex;flex-wrap:wrap;justify-content:space-between;gap:2px 14px;padding-block:7px;border-top:1px solid var(--bg-2);font-size:.92rem}
@@ -152,6 +157,16 @@ fieldset input:focus-visible+span{outline:3px solid var(--brand-2);outline-offse
 .groups dd{color:var(--muted)}
 .cta{display:grid;gap:24px}
 
+/* Pricing estimate */
+.calc{display:grid;gap:24px;margin-top:24px}
+.calc-in{display:grid;gap:18px}
+.calc label{font-weight:700}
+.calc input,.calc select{display:block;width:100%;min-height:50px;margin-top:6px;padding:10px 14px;font:inherit;font-weight:500;color:var(--text);background:#fff;border:1px solid #7f899e;border-radius:12px}
+.calc-out{background:var(--brand);color:#fff;border-radius:24px;padding:28px}
+.calc output{display:block;font-size:3rem;font-weight:800;line-height:1.15;letter-spacing:-.03em;margin-block:4px 10px}
+.calc-out p+p,.calc-out output+p+p{margin-top:12px;font-size:.92rem}
+#calc-detail{min-height:3.2em}
+
 /* Footer */
 .site-footer{background:#fff;border-top:1px solid var(--line);padding-block:44px 96px;font-size:.93rem;color:var(--muted)}
 .site-footer p{max-width:40ch}
@@ -198,9 +213,12 @@ dialog p{padding:12px 20px;font-size:.92rem;color:var(--muted)}
   .plan-band{padding-block:72px;margin-top:24px}
   .proof{grid-template-columns:auto 1fr 1.2fr 1fr;align-items:center}
   .flow{grid-template-columns:repeat(4,1fr)}
+  .flow-3{grid-template-columns:repeat(3,1fr)}
+  .calc-in{grid-template-columns:1fr 1fr}
   .fit{grid-template-columns:1fr 1fr}
   .costs{grid-template-columns:repeat(2,1fr)}
   .alts{grid-template-columns:repeat(3,1fr)}
+  .alts-4{grid-template-columns:1fr 1fr}
   .stack th,.stack td{padding:15px 20px;border-top:1px solid var(--line)}
   .stack thead th{border-top:0;background:var(--bg-2)}
   .stack tbody th{width:25%}
@@ -220,6 +238,8 @@ dialog p{padding:12px 20px;font-size:.92rem;color:var(--muted)}
   .hero{padding-top:36px}
   .hero-grid{grid-template-columns:1.12fr .88fr;gap:56px}
   .costs{grid-template-columns:repeat(4,1fr)}
+  .alts-4{grid-template-columns:repeat(4,1fr)}
+  .calc{grid-template-columns:1.2fr .8fr;gap:56px;align-items:center}
   .f-grid{grid-template-columns:2fr repeat(4,1fr)}
   .f-grid>div{grid-column:auto}
   .plan{grid-template-columns:1.2fr .8fr;gap:56px;align-items:center}

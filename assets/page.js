@@ -27,6 +27,33 @@
     T.track('review_planner_select', { cta_location: 'planner' });
   });
 
+  // ---- Pricing estimate ----------------------------------------------------
+  // Managed service plans carry no platform fee, per support.monster/compare.
+  // Whether they include the message allowance is not published, so extras are still counted.
+  var calc = $('calc');
+  function estimate() {
+    var f = calc.elements;
+    var whole = function (el, min) { return Math.max(min, Math.floor(Number(el.value)) || min); };
+    var managed = Number(f.managed.value);
+    var usd = function (n) { return '$' + n.toLocaleString('en-US'); };
+    var parts = [
+      [managed ? 'Managed service' : 'Standard plan', managed || 50],
+      ['extra messages', Math.max(0, Number(f.messages.value) - 25000) / 10000 * 25],
+      ['extra team members', (whole(f.seats, 1) - 5) * 10],
+      ['extra workspaces', (whole(f.workspaces, 1) - 2) * 25]
+    ].filter(function (p) { return p[1] > 0; });
+    $('calc-total').textContent = usd(parts.reduce(function (sum, p) { return sum + p[1]; }, 0));
+    $('calc-detail').textContent = parts.map(function (p) { return p[0] + ' ' + usd(p[1]); }).join(', ') + '.';
+  }
+  if (calc) {
+    calc.addEventListener('input', estimate);
+    calc.addEventListener('change', function (e) {
+      T.track('pricing_estimate_change', { cta_location: 'calculator_' + e.target.name });
+    });
+    calc.addEventListener('submit', function (e) { e.preventDefault(); });
+    estimate(); // the browser may restore earlier answers
+  }
+
   // ---- Booking dialog: Calendly loads only when someone asks for it --------
   var dialog = $('booking');
   function calendarUrl() {
@@ -36,7 +63,7 @@
       embed_type: 'Inline',
       utm_source: a.source,
       utm_medium: a.medium,
-      utm_campaign: a.campaign || 'integration_' + document.body.dataset.solution,
+      utm_campaign: a.campaign || document.body.dataset.pageCategory + '_' + document.body.dataset.solution,
       utm_content: [document.body.dataset.solution, T.state.selected_integration, T.state.primary_channel].join('__'),
       utm_term: a.term || ''
     });

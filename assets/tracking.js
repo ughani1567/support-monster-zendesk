@@ -139,7 +139,7 @@
         track('section_view', { section_name: x.target.id });
       });
     }, { rootMargin: '0px 0px -40% 0px' });
-    ['systems', 'compare', 'cost', 'plan'].forEach(function (id) {
+    ['systems', 'compare', 'cost', 'estimate', 'plans', 'plan'].forEach(function (id) {
       var el = document.getElementById(id);
       if (el) seen.observe(el);
     });

@@ -1,34 +1,46 @@
-# Support.Monster: AI agents for Zendesk
+# Support.Monster case study website
 
-A case study build: one commercial landing page with its integrations hub, lead tracking and a 90-day growth plan. It is not the official Support.Monster website.
+A 19-page website built as a case study: homepage, product, pricing, industry, comparison and integration pages, with lead tracking and a 90-day growth plan. It is not the official Support.Monster website.
 
-**Live page:** <https://ughani1567.github.io/support-monster-zendesk/integrations/zendesk/>
+- **Website:** <https://ughani1567.github.io/support-monster-zendesk/>
+- **Main case study page:** <https://ughani1567.github.io/support-monster-zendesk/integrations/zendesk/>
 
 | File | What it is |
 |---|---|
-| [`integrations/zendesk/index.html`](integrations/zendesk/index.html) | The main page |
-| [`integrations/index.html`](integrations/index.html) | Integrations hub that links to it |
+| [`src/`](src/) | Page content. Edit this, not the generated HTML |
+| [`build.js`](build.js) | Turns `src/` into the HTML pages and `sitemap.xml` |
 | [`assets/`](assets/) | Styles, scripts, font and images |
 | [`GROWTH_PLAN.md`](GROWTH_PLAN.md) | Diagnosis, roadmap, programmatic SEO and AI search plan |
 | [`TRACKING_SPEC.md`](TRACKING_SPEC.md) | Events, data-layer code and diagnostics |
-| [`reports/`](reports/) | Mobile Lighthouse report for the live page |
+| [`reports/`](reports/) | Mobile Lighthouse report for the main page |
 
-Plain HTML, CSS and JavaScript, with no build step or dependencies. Deploy the repository root to any static host.
+## Pages
 
-## Run it
+| Section | Pages |
+|---|---|
+| Main menu | Home, Engineering, Solutions, How it works, Integrations, Pricing |
+| Product | WhatsApp chatbot, marketing and calling |
+| Industries | Financial services, healthcare, retail, travel |
+| Compare | All comparisons, Zendesk, Respond.io, WATI, Interakt |
+| Integrations | Zendesk |
 
-```
-npx serve .
-```
+## Change a page
 
-Then open `/integrations/zendesk/`. Add `?tracking_debug=1` to print tracking events in the console.
+1. Edit the page in `src/`.
+2. Run `node build.js`. It needs Node.js and has no packages to install. The build stops if a page links to another page that doesn't exist.
+3. Commit the source and the generated HTML. GitHub Pages publishes the `main` branch.
 
-## Before it goes live on support.monster
+To preview it, run `npx serve .`. Add `?tracking_debug=1` to any page address to print tracking events in the console.
 
-- **Share image:** `og:image` points to the GitHub Pages copy so previews work today. Change it to the support.monster address at launch.
-- **Canonicals:** they point to `https://support.monster/integrations` and `/integrations/zendesk`, where the pages are meant to live. Those URLs do not exist yet.
-- **Sitemap:** add the two entries to the existing sitemap. Don't replace the live file.
+## Before any of this goes live on support.monster
+
+- **Product check:** have the team confirm the copy. It is based on the public website and vendors' public docs. The "What gets written to Zendesk" table and the AI and staff tables on industry pages are suggested setups, not records of a deployment.
+- **Results:** performance figures from the live industry pages are left out because no source is given for them.
+- **Canonicals:** they point to the matching support.monster address. `/engineering`, `/solutions`, `/how-it-works`, `/integrations` and `/integrations/zendesk` do not exist there yet.
+- **Share images:** `og:image` uses the GitHub Pages copy. Change `HOST` in `build.js` at launch.
+- **Sitemap:** merge the entries into the existing sitemap. Don't replace the live file.
 - **Tracking:** set the GTM container ID, and add the callback event described in the tracking spec.
-- **Product check:** have a Support.Monster engineer confirm the "What gets written to Zendesk" table. It is a typical setup based on Zendesk's public API docs, not a record of an existing deployment.
+- **Case study notice:** remove the bar at the top and the footer line.
+- **Prices:** recheck competitor prices. They were last checked on 13 December 2026.
 
-Plus Jakarta Sans is used under the SIL Open Font License. Support.Monster, Bykea, Meta and Zendesk names and logos belong to their owners.
+Plus Jakarta Sans is used under the SIL Open Font License. Support.Monster, Bykea, Meta, Zendesk, Respond.io, WATI and Interakt names and logos belong to their owners.

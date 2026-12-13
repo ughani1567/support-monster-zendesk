@@ -4,6 +4,8 @@
 
 **Shipped:** [`/integrations/zendesk`](integrations/zendesk/index.html), a page for teams that want to keep Zendesk and have someone run AI on top of it. A small [`/integrations`](integrations/index.html) hub supports it, so the menu and breadcrumbs lead to a real page.
 
+The repository also holds a full 19-page site around it: homepage, product, pricing, industry and comparison pages. Pages whose URL already exists on support.monster are proposed rewrites, not finished replacements. The Zendesk page remains the main deliverable.
+
 **Evidence used:** the Search Console export (26 October to 22 November 2026) and a check of 15 live product, industry and comparison pages on 13 December 2026. I had no keyword-volume tool, so query priorities below are judgement, not measured demand. Step one of the roadmap is to check them.
 
 ## 1. Diagnosis
@@ -29,6 +31,8 @@
 | No GA4 or GTM found in the HTML of the 15 pages | Leads cannot be traced to a page or query | See [TRACKING_SPEC.md](TRACKING_SPEC.md) |
 | 8 of 15 pages have no canonical tag, including the homepage and pricing | Duplicate URLs, such as campaign links, have no declared original | Add a self-referencing canonical to each |
 | `/whatsapp-chatbot` has about 320 words, no schema and no impressions in the export | It is the page for the broadest commercial topic | Rewrite it (roadmap item 2) |
+| `/vs-wati` shows outdated WATI prices: $49 and $99 a month, against $59 and $119 on WATI's own page on 13 December 2026 | Wrong competitor prices weaken trust in the whole comparison | Corrected in the version built here. Recheck all competitor prices every 90 days |
+| `/engineering`, `/solutions` and `/how-it-works` return 404. The menu items jump to homepage sections | None of these topics has a page that can rank or be linked to | Pages built here |
 
 ### Why the Zendesk page
 
@@ -39,9 +43,9 @@
 
 The case against it: Search Console shows no Zendesk demand yet. If the page has fewer than 100 non-branded impressions 45 days after indexing, keep the template and move effort to whichever roadmap page is earning them.
 
-### What I left alone, and why
+### What I would leave alone, and why
 
-- **The `/vs-` pages.** They already have about 1,800 words, tables and FAQs. They need links more than copy.
+- **The length of the live `/vs-` pages.** They already have about 1,800 words, tables and FAQs. Correct the prices and add links first. The shorter versions in this repository are an alternative to test, not a reason to delete that copy.
 - **"support monster".** It already ranks first with a 91% CTR.
 - **"monster whatsapp" and "whatsapp monster".** 11 impressions and no clicks. The intent is unclear and probably not a buyer.
 - **"how to delete bykea account".** A Bykea consumer query. It should be answered on Bykea's own site.
@@ -56,15 +60,15 @@ Ranked by expected leads: how close the searcher is to buying, how well the offe
 | # | Query | URL | Action | Days |
 |---|---|---|---|---|
 | 1 | zendesk ai agent implementation | `/integrations/zendesk` | **Built.** Launch, request indexing, link from the homepage and `/vs-zendesk` | 1–7 |
-| 2 | whatsapp ai agent for customer support | `/whatsapp-chatbot` | Rewrite around the managed service. Add pricing, proof, schema and a canonical | 8–20 |
+| 2 | whatsapp ai agent for customer support | `/whatsapp-chatbot` | **Draft built.** Rewrite around the managed service. Add pricing, proof, schema and a canonical | 8–20 |
 | 3 | salesforce whatsapp ai integration | `/integrations/salesforce` | New page from the Zendesk template | 15–30 |
 | 4 | managed ai customer support services | `/managed-ai-support` | New page: what the engineer does each week, scope, cost and first month | 20–35 |
-| 5 | whatsapp business calling api provider | `/whatsapp-calling` | Add supported markets, costs, a comparison table and a canonical | 30–40 |
-| 6 | respond.io alternative | `/vs-respond-io` | Add "alternative" wording, a switching plan and links from new pages | 35–45 |
-| 7 | wati alternative | `/vs-wati` | Same as above, plus a worked price example | 35–45 |
+| 5 | whatsapp business calling api provider | `/whatsapp-calling` | **Draft built.** Add supported markets, costs, a comparison table and a canonical | 30–40 |
+| 6 | respond.io alternative | `/vs-respond-io` | **Draft built.** Add "alternative" wording, a switching plan and links from new pages | 35–45 |
+| 7 | wati alternative | `/vs-wati` | **Draft built.** Same as above, plus a worked price example | 35–45 |
 | 8 | shopify whatsapp customer support ai | `/integrations/shopify` | New page covering order status and refund approval | 45–60 |
 | 9 | ai voice agent for genesys | `/integrations/genesys` | New page for teams keeping their telephony | 60–75 |
-| 10 | whatsapp ai support for banks | `/financial-services` | Upgrade. It already has 18 impressions at position 7. Add data handling, handoff and a canonical | 70–85 |
+| 10 | whatsapp ai support for banks | `/financial-services` | **Draft built.** Upgrade. It already has 18 impressions at position 7. Add data handling, handoff and a canonical | 70–85 |
 
 **Days 1–7, before any new page:** install GTM and GA4, add missing canonicals, and link every booking button to the 30-minute event.
 

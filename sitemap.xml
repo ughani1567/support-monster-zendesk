@@ -1,6 +1,74 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- At launch, add these entries to the existing support.monster sitemap. Do not replace that file. -->
+<!-- Production URLs. At launch, merge these with the existing support.monster sitemap. -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>https://support.monster/</loc>
+    <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
+    <loc>https://support.monster/engineering</loc>
+    <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
+    <loc>https://support.monster/solutions</loc>
+    <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
+    <loc>https://support.monster/how-it-works</loc>
+    <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
+    <loc>https://support.monster/pricing</loc>
+    <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
+    <loc>https://support.monster/whatsapp-chatbot</loc>
+    <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
+    <loc>https://support.monster/whatsapp-marketing</loc>
+    <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
+    <loc>https://support.monster/whatsapp-calling</loc>
+    <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
+    <loc>https://support.monster/financial-services</loc>
+    <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
+    <loc>https://support.monster/healthcare</loc>
+    <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
+    <loc>https://support.monster/retail</loc>
+    <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
+    <loc>https://support.monster/travel</loc>
+    <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
+    <loc>https://support.monster/compare</loc>
+    <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
+    <loc>https://support.monster/vs-zendesk</loc>
+    <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
+    <loc>https://support.monster/vs-respond-io</loc>
+    <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
+    <loc>https://support.monster/vs-wati</loc>
+    <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
+    <loc>https://support.monster/vs-interakt</loc>
+    <lastmod>2026-12-13</lastmod>
+  </url>
   <url>
     <loc>https://support.monster/integrations</loc>
     <lastmod>2026-12-13</lastmod>
