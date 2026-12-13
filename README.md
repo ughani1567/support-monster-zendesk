@@ -13,7 +13,7 @@ A 19-page website built as a case study: homepage, product, pricing, industry, c
 | [`assets/`](assets/) | Styles, scripts, font and images |
 | [`GROWTH_PLAN.md`](GROWTH_PLAN.md) | Diagnosis, roadmap, programmatic SEO and AI search plan |
 | [`TRACKING_SPEC.md`](TRACKING_SPEC.md) | Events, data-layer code and diagnostics |
-| [`reports/`](reports/) | Mobile Lighthouse report for the main page |
+| [`reports/`](reports/) | Mobile and desktop Lighthouse reports for the main page |
 
 ## Pages
 
