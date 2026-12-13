@@ -60,7 +60,13 @@
   }
 
   // ---- Event push --------------------------------------------------------
-  var state = { selected_integration: 'zendesk_only', primary_channel: 'whatsapp', cta_location: undefined };
+  // The planner's preselected answers, or not_selected on pages without a planner
+  var planner = document.getElementById('planner');
+  var state = {
+    selected_integration: planner ? planner.elements.system.value : 'not_selected',
+    primary_channel: planner ? planner.elements.channel.value : 'not_selected',
+    cta_location: undefined
+  };
 
   function track(event, params) {
     var payload = Object.assign({
@@ -133,7 +139,7 @@
         track('section_view', { section_name: x.target.id });
       });
     }, { rootMargin: '0px 0px -40% 0px' });
-    ['compare', 'cost', 'plan'].forEach(function (id) {
+    ['systems', 'compare', 'cost', 'plan'].forEach(function (id) {
       var el = document.getElementById(id);
       if (el) seen.observe(el);
     });

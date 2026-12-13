@@ -2,7 +2,7 @@
 
 **Goal:** weekly qualified leads from organic search: booked deployment reviews first, then callbacks and live AI demos.
 
-**Shipped:** [`/integrations/zendesk`](integrations/zendesk/index.html), a page for teams that want to keep Zendesk and have someone run AI on top of it.
+**Shipped:** [`/integrations/zendesk`](integrations/zendesk/index.html), a page for teams that want to keep Zendesk and have someone run AI on top of it. A small [`/integrations`](integrations/index.html) hub supports it, so the menu and breadcrumbs lead to a real page.
 
 **Evidence used:** the Search Console export (26 October to 22 November 2026) and a check of 15 live product, industry and comparison pages on 13 December 2026. I had no keyword-volume tool, so query priorities below are judgement, not measured demand. Step one of the roadmap is to check them.
 
@@ -24,7 +24,7 @@
 
 | Finding | Why it matters | Fix |
 |---|---|---|
-| `/integrations` returns 404. The menu item jumps to a homepage section | The main selling point has no page that can rank | Integration pages, starting with Zendesk |
+| `/integrations` returns 404. The menu item jumps to a homepage section | The main selling point has no page that can rank | Hub and Zendesk page built here. More integration pages follow |
 | "Book a call" opens a general Calendly menu that lists a GITEX meetup and a 15-minute option before the 30-minute slot | Visitors promised a deployment review have to guess which to choose | Link to the 30-minute event (done on this page). Apply it site-wide |
 | No GA4 or GTM found in the HTML of the 15 pages | Leads cannot be traced to a page or query | See [TRACKING_SPEC.md](TRACKING_SPEC.md) |
 | 8 of 15 pages have no canonical tag, including the homepage and pricing | Duplicate URLs, such as campaign links, have no declared original | Add a self-referencing canonical to each |
@@ -146,5 +146,5 @@ These are planning targets, not forecasts.
 |---|---|---|
 | Non-branded impressions per 28 days | Not measurable: most queries are hidden | 1,500 or more across commercial pages |
 | Commercial pages with a canonical and tracking | 0 of 15 have both | All |
-| Integration pages live and indexed | 0 | 4 |
+| Integration pages live and indexed on support.monster | 0 | 4 |
 | Booked reviews from organic per week | Not tracked | 2 or more |

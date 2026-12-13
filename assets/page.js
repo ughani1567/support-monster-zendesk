@@ -17,7 +17,7 @@
     web_app: 'Your site or app: branded chat and calling through our SDK or web widget.',
     social_email: 'Instagram, Facebook and email: what should land in one inbox, and who answers it.'
   };
-  $('planner').addEventListener('change', function (e) {
+  if ($('planner')) $('planner').addEventListener('change', function (e) {
     var system = this.elements.system.value;
     var channel = this.elements.channel.value;
     T.state.selected_integration = system;
@@ -36,8 +36,8 @@
       embed_type: 'Inline',
       utm_source: a.source,
       utm_medium: a.medium,
-      utm_campaign: a.campaign || 'integration_zendesk',
-      utm_content: ['zendesk', T.state.selected_integration, T.state.primary_channel].join('__'),
+      utm_campaign: a.campaign || 'integration_' + document.body.dataset.solution,
+      utm_content: [document.body.dataset.solution, T.state.selected_integration, T.state.primary_channel].join('__'),
       utm_term: a.term || ''
     });
   }

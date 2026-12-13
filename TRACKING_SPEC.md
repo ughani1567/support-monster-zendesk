@@ -30,7 +30,8 @@ Code: [`assets/tracking.js`](assets/tracking.js) (events and attribution) and [`
 | `booking_time_selected` | A date and time are picked in Calendly | `cta_location`, `form_provider` |
 | `callback_open` | "Request a callback" is clicked | `cta_location` |
 | `review_planner_select` | A planner answer changes | `cta_location` |
-| `section_view` | Comparison, cost or planner section is first seen | `section_name` |
+| `section_view` | The systems, comparison, cost or booking section is first seen | `section_name` |
+| `integration_select` | An integration is opened from the hub | `cta_location` |
 | `pricing_click` | The pricing link is clicked | `cta_location` |
 | `faq_open` | A question is opened | `question` |
 
@@ -41,10 +42,10 @@ Code: [`assets/tracking.js`](assets/tracking.js) (events and attribution) and [`
 | Parameter | Example | Notes |
 |---|---|---|
 | `page_path` | `/integrations/zendesk` | No query string |
-| `page_category` | `integration` | From `<body data-page-category>` |
-| `selected_solution` | `zendesk` | From `<body data-solution>` |
-| `selected_integration` | `shopify` | Planner answer. Default `zendesk_only` |
-| `primary_channel` | `whatsapp` | Planner answer. Default `whatsapp` |
+| `page_category` | `integration` | From `<body data-page-category>`. The hub sends `integration_hub` |
+| `selected_solution` | `zendesk` | From `<body data-solution>`. The hub sends `all` |
+| `selected_integration` | `shopify` | Planner answer. Default `zendesk_only`, or `not_selected` on the hub |
+| `primary_channel` | `whatsapp` | Planner answer. Default `whatsapp`, or `not_selected` on the hub |
 | `lead_source`, `lead_medium` | `google`, `organic` | This session |
 | `is_organic` | `true` | `lead_medium` is `organic` |
 | `utm_campaign`, `utm_content`, `utm_term` | `q1_zendesk` | Only when present in the URL |
@@ -123,7 +124,7 @@ The first match wins:
 5. Any other external referrer → `referral`
 6. Earlier source from the same session, otherwise `(direct) / (none)`
 
-The same source, medium and campaign are passed to Calendly with `utm_content=zendesk__{integration}__{channel}`, so sales can see them on the booking.
+The same source, medium and campaign are passed to Calendly with `utm_content={solution}__{integration}__{channel}`, so sales can see them on the booking.
 
 **Limits:** browsers send the referrer's domain, never the search query. Query data comes from Search Console, joined by landing page. Google AI Overviews count as `google / organic`, because the referrer is the same.
 

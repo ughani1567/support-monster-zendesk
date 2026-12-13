@@ -40,7 +40,7 @@ a{color:var(--brand);text-underline-offset:3px}
 .logo img{width:217px}
 .nav-wide{display:none}
 .nav-wide a:not(.btn){color:var(--muted);font-size:.94rem;font-weight:600;text-decoration:none}
-.nav-wide a:not(.btn):hover{color:var(--brand)}
+.nav-wide a:not(.btn):hover,.nav-wide a[aria-current]{color:var(--brand)}
 .nav-small summary{cursor:pointer;font-weight:700;padding:12px 0;list-style:none}
 .nav-small summary::-webkit-details-marker{display:none}
 .nav-small nav{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);padding:8px 24px 16px}
@@ -137,6 +137,20 @@ fieldset input:focus-visible+span{outline:3px solid var(--brand-2);outline-offse
 .faq p{padding-bottom:20px;color:var(--muted)}
 .sources{margin-top:28px;font-size:.88rem;color:var(--muted)}
 
+/* Integrations hub */
+.h1-wide{max-width:17em}
+.featured{display:block;margin-top:28px;padding:26px 28px;border-radius:var(--r);background:var(--brand);color:#fff;text-decoration:none}
+.featured:hover{background:#5c0055}
+.featured h3{font-size:1.5rem}
+.featured p{margin-top:8px;max-width:60ch}
+.featured .more{display:inline-block;margin-top:14px;font-weight:700;text-decoration:underline;text-underline-offset:4px}
+.groups{display:grid;gap:32px 56px;margin-top:36px}
+.groups dl{margin-top:10px}
+.groups dl div{display:flex;flex-wrap:wrap;justify-content:space-between;gap:2px 20px;padding-block:13px;border-top:1px solid var(--line-2)}
+.groups dt{font-weight:700}
+.groups dd{color:var(--muted)}
+.cta{display:grid;gap:24px}
+
 /* Footer */
 .site-footer{background:#fff;border-top:1px solid var(--line);padding-block:44px 96px;font-size:.93rem;color:var(--muted)}
 .site-footer p{max-width:40ch}
@@ -192,8 +206,10 @@ dialog p{padding:12px 20px;font-size:.92rem;color:var(--muted)}
   .cmp td{width:37.5%}
   .cmp td.us{background:var(--tint);font-weight:600}
   .cmp thead th.us{background:var(--brand);color:#fff}
-  .f-grid{grid-template-columns:2fr 1fr 1fr 1fr}
-  .f-grid>div{grid-column:auto}
+  .f-grid{grid-template-columns:repeat(4,1fr)}
+  .groups{grid-template-columns:1fr 1fr}
+  .cta{grid-template-columns:1.6fr 1fr;align-items:center}
+  .f-grid>div{grid-column:1/-1}
   .site-footer{padding-bottom:28px}
   .sticky{display:none}
 }
@@ -203,6 +219,8 @@ dialog p{padding:12px 20px;font-size:.92rem;color:var(--muted)}
   .hero{padding-top:36px}
   .hero-grid{grid-template-columns:1.12fr .88fr;gap:56px}
   .costs{grid-template-columns:repeat(4,1fr)}
+  .f-grid{grid-template-columns:2fr repeat(4,1fr)}
+  .f-grid>div{grid-column:auto}
   .plan{grid-template-columns:1.2fr .8fr;gap:56px;align-items:center}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.sticky{transition:none}}
