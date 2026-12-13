@@ -57,6 +57,12 @@
   $('booking-close').addEventListener('click', function () { dialog.close(); });
   dialog.addEventListener('click', function (e) { if (e.target === dialog) dialog.close(); });
 
+  // ---- Mobile menu: close it after a jump to a section on this page --------
+  var menu = document.querySelector('.nav-small');
+  menu.addEventListener('click', function (e) {
+    if (e.target.closest('a')) menu.open = false;
+  });
+
   // ---- Mobile booking bar: hidden while another booking button is on screen
   if ('IntersectionObserver' in window) {
     var onScreen = new Set();
