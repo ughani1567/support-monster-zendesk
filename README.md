@@ -10,7 +10,7 @@ A case study build: one commercial landing page, its lead tracking and a 90-day 
 | [`assets/`](assets/) | Styles, scripts, font and images |
 | [`GROWTH_PLAN.md`](GROWTH_PLAN.md) | Diagnosis, roadmap, programmatic SEO and AI search plan |
 | [`TRACKING_SPEC.md`](TRACKING_SPEC.md) | Events, data-layer code and diagnostics |
-| [`reports/`](reports/) | Mobile Lighthouse reports |
+| [`reports/`](reports/) | Mobile Lighthouse report for the live page |
 
 Plain HTML, CSS and JavaScript, with no build step or dependencies. Deploy the repository root to any static host.
 
