@@ -1,6 +1,7 @@
 /* Tokens follow support.monster's own custom.css */
-@font-face{font-family:"Plus Jakarta Sans";src:url(plus-jakarta-sans-latin.woff2) format("woff2");font-weight:400 800;font-display:swap}
-/* Fallback sized close to the web font so the swap does not move the layout */
+@font-face{font-family:"Plus Jakarta Sans";src:url(plus-jakarta-sans-latin.woff2) format("woff2");font-weight:400 800;font-display:optional}
+/* optional, plus the preload in each page: the font never swaps in late, so the layout cannot move */
+/* Fallback for visits where the font is not ready in time */
 @font-face{font-family:"PJS Fallback";src:local("Arial");size-adjust:104%;ascent-override:99.8%;descent-override:21.3%;line-gap-override:0%}
 :root{--brand:#820076;--brand-2:#c71890;--tint:#fbe4f6;--bg:#f4f6fb;--bg-2:#eef1f7;--card:#fff;--text:#151a28;--muted:#434b5e;--line:#dce1eb;--line-2:#c5ccda;--grad:linear-gradient(135deg,var(--brand),var(--brand-2));--r:16px}
 
